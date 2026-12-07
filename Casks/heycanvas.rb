@@ -4,20 +4,13 @@ cask "heycanvas" do
 
   url "https://github.com/jiatastic/heycanvas/releases/download/v#{version}/heycanvas.dmg"
   name "heycanvas"
-  desc "Draw on your Mac screen, freeze onto an infinite board, and present with zero friction"
+  desc "Screen pen, scroll-locked annotator, infinite board, and presenter toolkit"
   homepage "https://github.com/jiatastic/heycanvas"
 
-  depends_on macos: ">= :sonoma"
   depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "heycanvas.app"
-
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/heycanvas.app"],
-                   sudo: false,
-                   must_succeed: false
-  end
 
   zap trash: [
     "~/Library/Application Support/heycanvas",
@@ -29,5 +22,8 @@ cask "heycanvas" do
     Wake heycanvas anywhere with Double-tap ⌥ (Option) or ⌥D.
     Grant Screen Recording permission on first launch for freeze-to-board,
     export, 60fps zoom loupe, and scroll tracking.
+
+    If macOS warns about an unidentified developer, install with --no-quarantine
+    or run once: xattr -cr /Applications/heycanvas.app
   EOS
 end

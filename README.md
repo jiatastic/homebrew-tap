@@ -5,11 +5,11 @@ Official Homebrew tap for [heycanvas](https://github.com/jiatastic/heycanvas) â€
 ## Install
 
 ```bash
-brew install --cask jiatastic/tap/heycanvas
+brew install --cask --no-quarantine jiatastic/tap/heycanvas
 ```
 
 ## Upgrade
 
 ```bash
-brew upgrade --cask heycanvas
+brew upgrade --cask --no-quarantine heycanvas
 ```
