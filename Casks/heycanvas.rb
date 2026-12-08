@@ -1,10 +1,10 @@
 cask "heycanvas" do
-  version "0.1.1"
-  sha256 "970d66dc560b03970ea9f7e7d478797c672b6d3f37250faf146ec953651d877b"
+  version "0.1.2"
+  sha256 "59a0a7a04c847b5f6c1d5fbe735e25da042e5605e41ebb8ead444f65e3617014"
 
   url "https://github.com/jiatastic/heycanvas/releases/download/v#{version}/heycanvas.dmg"
   name "heycanvas"
-  desc "Screen pen, scroll-locked annotator, infinite board, and presenter toolkit"
+  desc "Screen pen, infinite board, and presenter toolkit"
   homepage "https://github.com/jiatastic/heycanvas"
 
   depends_on arch: :arm64
@@ -21,7 +21,7 @@ cask "heycanvas" do
   caveats <<~EOS
     Wake heycanvas anywhere with Double-tap ⌥ (Option) or ⌥D.
     Grant Screen Recording permission on first launch for freeze-to-board,
-    export, 60fps zoom loupe, and scroll tracking.
+    PNG export, and the 60fps zoom loupe.
 
     If macOS warns about an unidentified developer, install with --no-quarantine
     or run once: xattr -cr /Applications/heycanvas.app
