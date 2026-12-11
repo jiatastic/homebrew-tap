@@ -1,6 +1,6 @@
 cask "heycanvas" do
-  version "0.1.2"
-  sha256 "59a0a7a04c847b5f6c1d5fbe735e25da042e5605e41ebb8ead444f65e3617014"
+  version "0.1.3"
+  sha256 "fe6fdc3efeed89d0e852c44b9c282f6c65af11fd4041b3ac281639a874f80b84"
 
   url "https://github.com/jiatastic/heycanvas/releases/download/v#{version}/heycanvas.dmg"
   name "heycanvas"
